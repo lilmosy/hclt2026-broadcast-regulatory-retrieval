@@ -2,7 +2,7 @@
 
 **Evaluating Agentic Regulatory Retrieval Using a Synthetic Benchmark from Broadcasting Violations** (HCLT 2026)
 
-조소영 · 허윤석 — 서강대학교
+조소영 · 허윤석 — 서강대학교 · **HCLT 2026 우수논문상**
 
 HCLT 2026 논문의 평가 데이터, 규정 코퍼스, 프롬프트, 그리고 벤치마크 생성과 LLM-Wiki 실행 코드를 공개합니다.
 
