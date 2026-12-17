@@ -1,8 +1,16 @@
-# 방송심의 위반 사례 기반 합성 벤치마크를 활용한 에이전트 규정 검색 평가
+<p align="center"><a href="#과제"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hclt-dark.svg"><img src="assets/card-hclt-light.svg" width="640" alt="현장의 말로는 찾지 못한 조항을 규정의 말로 바꿔 찾는다"></picture></a></p>
 
-**Evaluating Agentic Regulatory Retrieval Using a Synthetic Benchmark from Broadcasting Violations** (HCLT 2026)
+<h1 align="center">방송심의 위반 사례 기반 합성 벤치마크를 활용한<br>에이전트 규정 검색 평가</h1>
 
-조소영 · 허윤석 — 서강대학교 · **HCLT 2026 우수논문상**
+<p align="center"><b>Evaluating Agentic Regulatory Retrieval Using a Synthetic Benchmark from Broadcasting Violations</b><br>
+조소영 · 허윤석 — 서강대학교 HAICoLab<br>
+<b>HCLT 2026 우수논문상</b></p>
+
+<p align="center">
+  <a href="data/README.md"><img src="assets/btn-data.svg" height="30" alt="벤치마크 데이터"></a>&nbsp;
+  <a href="#결과"><img src="assets/btn-result.svg" height="30" alt="결과"></a>&nbsp;
+  <a href="#인용"><img src="assets/btn-cite.svg" height="30" alt="인용"></a>
+</p>
 
 HCLT 2026 논문의 평가 데이터, 규정 코퍼스, 프롬프트, 그리고 벤치마크 생성과 LLM-Wiki 실행 코드를 공개합니다.
 
